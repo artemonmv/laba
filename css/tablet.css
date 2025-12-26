@@ -1,0 +1,393 @@
+body {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0;
+
+}
+
+.css3 {
+    display: none;
+}
+
+.navigation {
+    display: flex;
+    width: 90%;
+    height: 6vw;
+    margin-top: 2vw;
+    margin-left: 7.5vw;
+    align-items: center;
+}
+
+.navigation-logoimage {
+    background-image: url(logoimage.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 6vw;
+    height: 6vw;
+}
+
+.navigation-logo {
+    display: grid;
+    width: 30vw;
+    align-items: center;
+    justify-content: flex-start;
+    margin-left: 1vw;
+
+}
+
+.navigation-text {
+    display: none;
+    width: 7vw;
+    align-items: center;
+    margin-left: 1vw;
+    justify-content: flex-start;
+
+}
+.navigation-lock {
+    display: flex;
+    background-image: url(logotip.png);
+    background-size: cover;
+    width: 3vw;
+    height: 3vw;
+    
+    margin-left: 40vw;
+}
+.center {
+    display: flex;
+    height: 50vw;
+    justify-content: center;
+    text-align: center;
+    margin-top: 10vw;
+    /* border: solid 3px red; */
+}
+
+.content {
+    display: none;
+    flex-direction: column;
+    width: 30%;
+    height: 30vw;
+    margin-left: 7.5vw;
+    margin-top: 15vw;
+
+}
+
+.content-css2 {
+    display: flex;
+    flex-direction: column;
+    width: 50vw;
+    height: 20vw;
+    /* border: solid 4px rgb(0, 164, 95); */
+    align-items: flex-start;
+
+}
+
+.container-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    align-items: center;
+    /* border: solid 3px blueviolet; */
+    width: 80vw;
+    height: 25vw;
+    margin-top: 25vw;
+    align-items: flex-start;
+}
+
+.content-text-title {
+    display: flex;
+    color: chocolate;
+    font-family: "Poppins", sans-serif;
+    font-size: 36px;
+    /* border: solid 3px blueviolet; */
+}
+
+.content-text {
+    display: flex;
+    line-height: 158%;
+    letter-spacing: 2.5px;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    justify-content: flex-start;
+    /* border: solid 3px blueviolet; */
+}
+
+.image-content {
+    position: relative;
+    background-image: url(center.png);
+    background-size: cover;
+    margin-top: 15vw;
+    display: flex;
+    width: 35vw;
+    height: 35vw;
+    /* border: solid 3px red; */
+    text-align: center;
+
+
+
+}
+
+.circle-around-image-content {
+    position: absolute;
+    width: 70vw;
+    height: 70vw;
+    border: dashed 1px brown;
+    border-radius: 50%;
+    z-index: 12;
+    justify-self: center;
+    align-self: center;
+    right: -17.5vw;
+    animation: rotation 50s linear infinite;
+}
+
+
+.button {
+    margin-top: 4vw;
+    width: 163px;
+    height: 50px;
+    background-color: #EC833E;
+    border: none;
+    border-radius: 48px;
+    color: white;
+    font-size: 1em;
+}
+
+.image-around-circle1,
+.image-around-circle2,
+.image-around-circle3,
+.image-around-circle4,
+.image-around-circle5,
+.image-around-circle6,
+.image-around-circle7,
+.image-around-circle8,
+.image-around-circle9,
+.image-around-circle10 {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: 10vw;
+    height: 10vw;
+    border-radius: 50%;
+    z-index: 10;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transform: scale(1.0);
+    transition: transform 0.5s ease-out;
+}
+
+.image-around-circle1:hover,
+.image-around-circle2:hover,
+.image-around-circle3:hover,
+.image-around-circle4:hover,
+.image-around-circle5:hover,
+.image-around-circle6:hover,
+.image-around-circle7:hover,
+.image-around-circle8:hover,
+.image-around-circle9:hover,
+.image-around-circle10:hover {
+    transform: scale(2);
+}
+
+.image-around-circle1 {
+    top: 45%;
+    left: 94%;
+    background-image: url(image1.png);
+}
+
+
+.image-around-circle2 {
+    top: 18%;
+    left: 87%;
+    background-image: url(image5.png);
+}
+
+.image-around-circle3 {
+    background-image: url(image3.png);
+
+    top: -3%;
+    left: 60%;
+}
+
+.image-around-circle4 {
+    background-image: url(image4.png);
+
+    top: -3%;
+    left: 28%;
+}
+
+.image-around-circle5 {
+    background-image: url(image5.png);
+    top: 18%;
+    left: 1%;
+}
+
+.image-around-circle6 {
+    top: 45%;
+    left: -6%;
+    background-image: url(image6.png);
+}
+
+.image-around-circle7 {
+    top: 74%;
+    left: 4%;
+    background-image: url(image1.png);
+}
+
+.image-around-circle8 {
+    top: 90%;
+    left: 28%;
+    background-image: url(image6.png);
+}
+
+.image-around-circle9 {
+    top: 90%;
+    left: 60%;
+    background-image: url(image3.png);
+}
+
+.image-around-circle10 {
+    top: 74%;
+    left: 84%;
+    background-image: url(image4.png);
+}
+
+
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.image-around-circle10:hover {
+    animation: none;
+}
+
+.circle {
+    position: absolute;
+    width: 130vw;
+    height: 130vw;
+    background-color: #EC833E;
+    border-radius: 50%;
+    left: 28vw;
+    top: -70vw;
+    z-index: -1;
+}
+
+.circle-container {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.snow1,
+.snow,
+.snow2,
+.snow3,
+.snow4,
+.snow5,
+.snow6,
+.snow7,
+.snow8,
+.snow9,
+.snow10,
+.snow11,
+.snow12,
+.snow13 {
+    position: absolute;
+    width: 0.5vw;
+    height: 0.5vw;
+    background-color: white;
+    border-radius: 50%;
+    left: 50%;
+    box-shadow: 0 0 10px 5px rgba(254, 254, 201, 0.5);
+   
+    z-index: 100;
+}
+
+@keyframes snowing {
+    0% {
+        transform: translateY(0%)
+    }
+
+    100% {
+        transform: translateY(140vh)
+    }
+}
+
+
+.snow {
+    left: 5%;
+ animation: snowing 6.23s linear infinite;
+}
+
+.snow1 {
+    left: 10%;
+ animation: snowing 3s linear infinite;
+}
+
+.snow2 {
+    left: 15%;
+     animation: snowing 3.5s linear infinite;
+}
+
+.snow3 {
+    left: 22%;
+     animation: snowing 4s linear infinite;
+}
+
+.snow4 {
+    left: 28%;
+     animation: snowing 4.5s linear infinite;
+}
+
+.snow5 {
+    left: 35%;
+     animation: snowing 5s linear infinite;
+}
+
+.snow6 {
+    left: 43%;
+     animation: snowing 6.5s linear infinite;
+}
+
+.snow7 {
+    left: 49%;
+     animation: snowing 6s linear infinite;
+}
+
+.snow8 {
+    left: 56%;
+     animation: snowing 5.5s linear infinite;
+}
+
+.snow9 {
+    left: 63%;
+     animation: snowing 7s linear infinite;
+}
+
+.snow10 {
+    left: 72%;
+     animation: snowing 7.5s linear infinite;
+}
+
+.snow11 {
+    left: 80%;
+     animation: snowing 8s linear infinite;
+
+}
+
+.snow12 {
+    left: 85%;
+     animation: snowing 8.5s linear infinite;
+}
+
+.snow13 {
+    left: 92%;
+     animation: snowing 9s linear infinite;
+}
